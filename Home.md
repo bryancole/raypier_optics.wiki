@@ -17,8 +17,8 @@ speed-up was slight (a few % maybe). I have not decided whether to merge the wor
 
 I think the main problem is that the tracing speed bottleneck is memory bandwidth, not CPU bandwidth.
 
-## Method-of-moments physical optics propagation
+## Physical optics propagation
 
 I haven't started on this yet. A still thinking about it. For my work, I often need to simulate long wavelengths. The Gausslets system requires breaking a beam into near-paraxial beamlets. This requires beam diameters many wavelengths across (~100 or more) for good results.
-I want to work with apertures only a few wavelengths across. Gausslets turn out to be not so useful. I think I need to develop a beam-propagation based on method-of-monents (~similar to Huygens Wavelets) to propagate fields from one surface to the next. It would be a sequential "trace" but that's ok.
+I want to work with apertures only a few wavelengths across. Gausslets turn out to be not so useful. I think I need to develop a beam-propagation based on surface integration over each optical face. It would be a sequential "trace" but that's ok. Probably quite an inefficient technique but ok at long wavelengths.
 
