@@ -6,8 +6,7 @@ These are notes for my own benefit, to remind me what I am/was/ working on
 
 ## Bezier Patches
 
-Got the basic Bezier patch evaluation and visualisation working. The make these tracable, the first step is to make a coarse mesh evalusation
-as a structured grid. This can be traced using an OBB-tree to get an approximate intersection. Then use Newton-Raphson to iterate to accurate intersection.
+Got the basic Bezier patch evaluation, visualisation and tracing working. To tracable freeform surfaces like this, the first step is to make a coarse mesh evalusation as a structured grid. This can be traced using an OBB-tree to get an approximate intersection. Then use Newton-Raphson to iterate to accurate intersection. A recent extension of this work has been to add BSpline surface patches. BSplines are a little more flexible than Bezier patches, but a bit slower to evaluate and trace. CAD systems usually generate BSpline surfaces as their most general surface geometry type, so being able to trace such surfaces directly is a step towards tracing general CAD models. NB. PythonOCC has functions for converting BSPlines surfaces to Bezier patches and vice versa.
 
 ## Multicore Tracing
 
